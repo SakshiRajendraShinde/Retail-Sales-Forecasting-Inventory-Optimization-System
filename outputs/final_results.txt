@@ -1,0 +1,10 @@
+=== MODEL COMPARISON ===
+Random Forest MAE: 3.93
+ARIMA MAE: 12.04
+Random Forest RMSE: 5.15
+ARIMA RMSE: 14.05
+
+=== INVENTORY RECOMMENDATION ===
+Safety Stock: 43.52
+Reorder Point: 272.72
+Order Quantity: 172.72
